@@ -1,0 +1,45 @@
+ /* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+        .container ,.container-sm{
+            max-width: 100% !important ;
+        }
+}
+
+ /* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+
+}
+
+ /* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    #my-nav .navbar-nav {
+            border: none !important;
+        }
+        #my-header  .left-content-side {
+            border-top-left-radius: 24px  ;
+            border-top-right-radius: 0;
+            border-bottom-left-radius: 24px;
+            border-bottom-right-radius: 0;
+        }
+
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    .container,
+        .container-sm {
+            max-width: 1140px !important;
+        }
+
+}
+
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+    @media (min-width: 1200px) {
+        .container,
+        .container-sm {
+            max-width: 1320px !important;
+        }
+    }
+    }

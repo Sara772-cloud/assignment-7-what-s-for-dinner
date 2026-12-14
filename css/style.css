@@ -1,0 +1,396 @@
+/* ------------------------ Global Style ----------------------- */
+@font-face {
+    font-family:"Segoe";
+    src: url('../fonts/segoe-ui-4-cufonfonts/Segoe UI.ttf');
+}
+
+body {
+    /* font-family: "Segoe"; */
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    background-image: var(--body-color);
+}
+
+/* html{
+    scroll-padding: ;
+} */
+
+
+:root{
+    --main-clr:linear-gradient(to bottom right,#ff6900 0%,#fb2c36 100%);
+    --med-orange:#ffb86a;
+    --med-orange-2:#ffd7a8;
+    --orange:#f54a00;
+    --semi-orange:#ff6900;
+    --dark-text:#101828;
+    --light-gray-text:#6a7282;
+    --gray:#4a5565;
+    --extra-l-orange: #ffedd4;
+    --body-color:linear-gradient(to bottom right,#fff7ed 0%,#fffbeb 50%,#fefce8 100%);
+    --main-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+    --star-yellow-color:#fdc700;
+    --light-white:#fffffff2;
+    --red:#fb2c36;
+    --bloody-red:#9f0712;
+    --upper-med-red:#e7000b;
+    --extra-l-red:#fef2f2;
+    --blue:#2b7fff;
+    --span-blue:#1447e6;
+    --span-green:#008236;
+    --extra-light-green:#dcfce7;
+    --extra-light-blue:#dbeafe;
+    --extra-light-yellow:#fef9c2;
+    --meduim-gray:#364153;
+    --fire-icn:#f54a00;
+    --bg-macros:#fbf9fa;
+    --macros-blue:#155dfc;
+    --macros-yellow:#d08700;
+    --macros-red:#e7000b;
+    --macros-green:#00a63e;
+    --macros-pink:#e60076;
+    --bg-red-macros:#ffe2e2;
+    --extra-light-pink:#fce7f3;
+
+}
+
+
+
+
+
+
+/* --------------------------- used colors ---------------------- */
+.text-dark{
+    color:var(--dark-text) !important;
+}
+.text-gray{
+    color:var(--gray);
+}
+.text-macros-blue{
+    color:var(--macros-blue);
+}
+.text-macros-yellow{
+    color:var(--macros-yellow);
+}
+.text-macros-red{
+    color:var(--macros-red);
+}
+.text-macros-green{
+    color:var(--macros-green);
+}
+.text-macros-pink{
+    color:var(--macros-pink);
+}
+.text-bloody-red{
+    color:var(--bloody-red);
+}
+.text-upper-med-red{
+    color:var(--upper-med-red);
+}
+.text-orange{
+    color:var(--orange);
+}
+.text-meduim-gray{
+    color:var(--meduim-gray);
+}
+.text-semi-orange{
+    color:var(--semi-orange);
+}
+.text-star {
+    color: var(--star-yellow-color);
+}
+.text-red {
+    color: var(--red);
+}
+.text-blue{
+    color: var(--blue);
+}
+.text-light-gray{
+    color:var(--light-gray-text);
+}
+.text-span-blue {
+    color: var(--span-blue);
+}
+.text-span-green {
+    color: var(--span-green);
+}
+.text-fire-icn{
+    color: var(--fire-icn);
+}
+.bg-body{
+    background-color: var(--body-color);
+}
+.bg-main {
+    background-image: var(--main-clr);
+}
+.bg-extra-light-blue{
+    background-color: var(--extra-light-blue);
+}
+.bg-extra-light-pink{
+    background-color: var(--extra-light-pink);
+}
+.bg-macros-red{
+    background-color: var(--bg-red-macros);
+}
+.bg-extra-light-yelllow{
+    background-color: var(--extra-light-yellow);
+}
+.bg-extra-light-red{
+    background-color: var(--extra-l-red);
+}
+.bg-semi-orange{
+    background-color: var(--semi-orange);
+}
+.bg-extra-light-green{
+    background-color: var(--extra-light-green);
+}
+.bg-light-white {
+    background-color: var(--light-white);
+}
+.bg-orange{
+    background-color: var(--orange);
+}
+.bg-macros{
+    background-color: var(--bg-macros);
+}
+.bg-extra-l-orange{
+    background-color: var(--extra-l-orange);
+}
+.main-lg-shadow{
+    box-shadow: var(--main-shadow);
+}
+.border-orange-2{
+    border: 2px solid var(--med-orange);
+}
+.border-main-full{
+    border: 1px solid var(--extra-l-orange);
+}
+.rounded-24{
+    border-radius: 24px;
+}
+.rounded-12{
+    border-radius: 12px;
+}
+
+
+
+/* -------------------------------------------------------------- */
+/* ----------------------  Fonts -------------------------------- */
+.fs-24{
+    font-size: 24px;
+}
+.fs-36{
+    font-size: 36px;
+}
+.fs-14{
+    font-size: 14px;
+}
+.fs-18{
+    font-size: 18px;
+}
+.fs-20{
+    font-size: 20px;
+}
+.fs-12{
+    font-size: 12px;
+}
+
+
+
+/* -------------------------------------------------------------- */
+/* --------------------------- Spacing -------------------------- */
+.px-24{
+    padding-inline: 24px;
+}
+.py-32{
+    padding-block: 32px;
+}
+.p-40{
+    padding: 40px;
+}
+.p-24{
+    padding: 24px;
+}
+.p-spans{
+    padding: 4px 12px;
+}
+.me-12{
+    margin-right: 12px;
+}
+.mb-12{
+    margin-bottom: 12px;
+}
+.me-24{
+    margin-right: 24px;
+}
+.mb-24{
+    margin-bottom: 24px;
+}
+.mt-32{
+    margin-top:32px;
+}
+
+/* -------------------------------------------------------------- */
+
+/* #region Navbar Section */
+.navbar{
+    border-bottom: 1px solid var(--extra-l-orange);
+}
+
+#my-nav .nav-item {
+    display: flex;
+    align-items: center;
+    transition: color 0.15;
+}
+
+#my-nav .nav-item i ,#my-nav .nav-item span {
+    transition: color 0.15s;
+}
+
+#my-nav .nav-item:hover i , #my-nav .nav-item:hover span{
+    color: var(--orange);
+    cursor: pointer;
+}
+#my-nav .navbar-brand{
+    width: 48px;
+    height:48px;
+}
+#my-nav .nav-link.avatar-nav {
+    width: 40px;
+    height:40px;
+}
+#my-nav .navbar-toggler{
+    border: none ;
+    font-size: 21px;
+}
+#my-nav .navbar-toggler .navbar-toggler-icon{
+    transition: background-image 0.15s;
+}
+#my-nav .navbar-toggler .navbar-toggler-icon:hover{
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23f54a00' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+#my-nav .navbar-toggler:focus,
+#my-nav .navbar-toggler:focus-visible,
+#my-nav .navbar-toggler:active {
+    outline: none;
+    box-shadow: none;
+}
+
+/* #endregion*/
+
+/* #region Header Section */
+#my-header .container{
+    max-width: 1250px;
+}
+.left-content-side{
+    border-top-right-radius: 24px;
+    border-top-left-radius: 24px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius:0;
+}
+
+#my-header .rating-layer{
+    top: 24px;
+    left: 24px;
+}
+#my-header .img-caption-details-layer{
+    backdrop-filter: blur(8px);
+}
+#my-header .img-caption-details-layer{
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+}
+#my-header .save-icn ,#my-header .share-icn{
+    width: 48px;
+    height: 48px;
+    transition: background-color 0.15s;
+}
+#my-header .save-icn:hover ,#my-header .share-icn:hover{
+    width: 48px;
+    height: 48px;
+    background-color: var(--med-orange-2);
+}
+#my-header .high-prep-time-alert{
+    border-left: 4px solid var(--red);
+}
+#my-header  .nav.nav-pills{
+    border-bottom: 1px solid #ebe6e7;
+}
+#my-header .nav-pills .nav-link {
+    border-radius: 0;
+    color: var(--light-gray-text);
+}
+
+#my-header .nav-pills .nav-link:hover {
+    color:var(--meduim-gray);
+}
+#my-header .nav-pills .nav-link.active{
+    background-color: transparent;
+    color:var(--orange);
+}
+#my-header .nav-pills .nav-item:has(.nav-link.active) {
+    border-bottom: 2px solid var(--orange);
+}
+#my-header .tab-content{
+    height: 353px;
+}
+#my-header .overflow-y-auto{
+    scrollbar-width: thin;
+    scrollbar-color: #fe886a4d transparent;
+}
+#pills-ingredients .num-itm{
+    width: 24px;
+    height: 24px;
+    margin: 2px 12px 0 0;
+}
+#pills-ingredients{
+    background-color: #FFF9EC;
+}
+
+#pills-instructions .num-itm {
+    width: 48px;
+    height: 48px;
+}
+.macros-icn-representor{
+    width: 40px;
+    height: 40px;
+}
+.tip-icn{
+    width: 20px;
+    height: 28px;
+    margin: 4px 12px 0 0 ;
+    color:#e17100;
+}
+.tip-item{
+    background-color: #fffbeb;
+    border-left: 4px solid #ffb900;
+}
+.choose-another-recipe{
+    border-top:1px solid #ebe6e7;
+    padding-top: 24px;
+}
+.choose-another-recipe button{
+    background-image: linear-gradient(to right , #ff6900 0%, #fb2c36 100%);
+    padding:12px 24px;
+    transition: box-shadow 0.15s, transform 0.15s;
+    
+}
+.choose-another-recipe button:hover{
+    transform: scale(1.05);
+    box-shadow:0 20px 25px -5px #0000001a, 0 8px 10px -6px #0000001a;
+    background-image: linear-gradient(to right,   #f54a00 0%,  #e7000b 100%);
+}
+.desc-p{
+    max-width: 550px;
+}
+
+
+/* #endregion */
+
+
+
+
+
+
+
+
+/* ------------------------------------------------------------- */
